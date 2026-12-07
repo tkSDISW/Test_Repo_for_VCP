@@ -19,7 +19,12 @@
       "id": "obs-0002-19b1f15fdaf542c9943c27bc785ecfa7",
       "type": "observation",
       "timestamp": "2026-10-27T15:57:18Z",
+      "last_updated": "2026-12-07T17:44:06Z",
       "title": "## VCP-0002: AFT Canister",
+      "author": "Cartenza (Siemens Claude via Gateway After Treatment)",
+      "contributors": [
+        "Cartenza (Siemens Claude via Gateway After Treatment)"
+      ],
       "tags": [],
       "file_path": "entries/obs-0002-19b1f15fdaf542c9943c27bc785ecfa7.md"
     }

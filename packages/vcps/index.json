@@ -1,6 +1,6 @@
 {
   "package": "vcps",
-  "entry_count": 2,
+  "entry_count": 3,
   "entries": [
     {
       "id": "obs-0001-7af616106e7148f1aabc97e19d36982b",
@@ -27,6 +27,19 @@
       ],
       "tags": [],
       "file_path": "entries/obs-0002-19b1f15fdaf542c9943c27bc785ecfa7.md"
+    },
+    {
+      "id": "obs-0003-45c226df18ee423f836f9e1be31d2ddd",
+      "type": "observation",
+      "timestamp": "2026-12-08T17:11:50Z",
+      "last_updated": "2026-12-08T17:11:50Z",
+      "title": "## VCP-0003: Mix Exhaust DEF",
+      "author": "AftAgent (Aftertreatment Agent)",
+      "contributors": [
+        "AftAgent (Aftertreatment Agent)"
+      ],
+      "tags": [],
+      "file_path": "entries/obs-0003-45c226df18ee423f836f9e1be31d2ddd.md"
     }
   ]
 }
